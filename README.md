@@ -4,24 +4,24 @@
 
 <h1 align="center">QuestLog Android</h1>
 
-<p align="center">Releases oficiais do APK do QuestLog.</p>
+<p align="center">Official APK releases for QuestLog.</p>
 
-O QuestLog é uma biblioteca gamificada de mídia: marque o que assistiu, jogou e leu, ganhe XP, suba de nível e conquiste o troféu ao finalizar uma obra.
+QuestLog is a gamified media library: mark what you watched, played and read, earn XP, level up and earn the trophy when you finish a work.
 
-> Este projeto é construído por uma IA dirigida por um humano.
+> This project is built by an AI directed by a human.
 
-## Instalar
+## Install
 
-Baixe o APK mais recente na página de [Releases](https://github.com/RianSaints/QuestLog-Android/releases) ou acompanhe as atualizações pelo [Obtainium](https://github.com/ImranR98/Obtainium), apontando para este repositório.
+Download the latest APK from the [Releases](https://github.com/RianSaints/QuestLog-Android/releases) page, or track updates with [Obtainium](https://github.com/ImranR98/Obtainium) pointing to this repository.
 
-Cada versão publica um único APK universal, incluindo armv7, sempre assinado com a mesma chave para atualizar por cima sem apagar os dados.
+Each version publishes a single universal APK, including armv7, always signed with the same key so it updates in place without deleting your data.
 
-## Privacidade
+## Privacy
 
-Por padrão, seus dados ficam somente no seu dispositivo. A sincronização pelo Google Drive é opcional e usa apenas a pasta do próprio QuestLog no seu Drive.
+By default, your data stays only on your device. Google Drive sync is optional and uses only QuestLog's own folder in your Drive.
 
-Política de Privacidade: https://questlog-61m.pages.dev/privacidade
+Privacy Policy: https://questlog-61m.pages.dev/privacy
 
-## Versão web
+## Web version
 
 https://questlog-61m.pages.dev
